@@ -1,4 +1,5 @@
 const posts = [
+  {"title":"India’s AI Startups Raise $500M","date":"2027-01-01","summary":"Indian AI firms attract global investors.","content":"Startups in Bengaluru and Hyderabad have secured major funding...","image":"https://source.unsplash.com/400x200/?ai","category":"Tech","subcategory":"AI"},
   {"title":"India’s AI Startups Raise $500M","date":"2026-12-31","summary":"Indian AI firms attract global investors.","content":"Startups in Bengaluru and Hyderabad have secured major funding...","image":"https://source.unsplash.com/400x200/?ai","category":"Tech","subcategory":"AI"},
   {"title":"India’s AI Startups Raise $500M","date":"2026-12-30","summary":"Indian AI firms attract global investors.","content":"Startups in Bengaluru and Hyderabad have secured major funding...","image":"https://source.unsplash.com/400x200/?ai","category":"Tech","subcategory":"AI"},
   {"title":"India’s AI Startups Raise $500M","date":"2026-12-29","summary":"Indian AI firms attract global investors.","content":"Startups in Bengaluru and Hyderabad have secured major funding...","image":"https://source.unsplash.com/400x200/?ai","category":"Tech","subcategory":"AI"},
